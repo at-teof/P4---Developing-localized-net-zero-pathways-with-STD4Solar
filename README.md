@@ -57,7 +57,7 @@ This section documents the structured progress of the final PhD synthesis paper.
 ## 📁 Repository Structure
 
 ```text
-P4-STD4Solar-Synthesis/
+P4---Developing-localized-net-zero-pathways-with-STD4Solar/
 │
 ├── README.md
 ├── manuscript/
